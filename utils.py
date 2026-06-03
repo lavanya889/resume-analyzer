@@ -1,6 +1,8 @@
 from sentence_transformers import SentenceTransformer
 from sklearn.metrics.pairwise import cosine_similarity
+from spacy.matcher import PhraseMatcher
 import PyPDF2
+import spacy
 
 # Load model once
 model = SentenceTransformer('all-MiniLM-L6-v2')
@@ -29,6 +31,42 @@ def get_embedding(text):
         return None
     return model.encode(text)
 
+
+nlp = spacy.load("en_core_web_sm")
+
+with open("skills.txt", "r", encoding="utf-8") as f:
+    SKILLS = [
+        line.strip().lower()
+        for line in f
+        if line.strip()
+    ]
+
+matcher = PhraseMatcher(
+    nlp.vocab,
+    attr="LOWER"
+)
+
+patterns = [
+    nlp.make_doc(skill)
+    for skill in SKILLS
+]
+
+matcher.add(
+    "SKILLS",
+    patterns
+)
+
+#skills extraction function 
+def skill_extraction(text):
+    doc = nlp(text)
+
+    matches = matcher(doc)
+    skills_found = set()
+    for match_id, start, end in matches:
+        skill = doc[start:end].text.lower()
+
+        skills_found.add(skill)
+    return sorted(list(skills_found))
 # Similarity score
 def get_similarity(resume_emb, jd_emb):
     if resume_emb is None or jd_emb is None:

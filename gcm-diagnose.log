@@ -1,0 +1,195 @@
+﻿Diagnose log at 2026-05-03T12:06:37Z
+
+AppPath: C:\Users\lavan\Git\mingw64\bin\git-credential-manager.exe
+InstallDir: C:\Users\lavan\Git\mingw64\bin\
+Version: 2.6.1+786ab03440ddc82e807a97c0e540f5247e44cec6
+
+------------
+Diagnostic: Environment
+Skipped: False
+Success: True
+Exception: None
+Log:
+OSType: Windows
+OSVersion: 10.0 (build 22621)
+Reading environment variables... OK
+ Variables:
+HOMEPATH=\Users\lavan
+DriverData=C:\Windows\System32\Drivers\DriverData
+COMPUTERNAME=LAVANYA
+GIT_TRACE2_PARENT_SID=7b5d858e-5b6a-4d02-b687-9c78d8cb8a97
+CommonProgramFiles(x86)=C:\Program Files (x86)\Common Files
+OneDrive=C:\Users\lavan\OneDrive
+PYTHON_BASIC_REPL=1
+BUNDLED_DEBUGPY_PATH=c:\Users\lavan\.vscode\extensions\ms-python.debugpy-2026.7.11211011-win32-x64\bundled\libs\debugpy
+PYDEVD_DISABLE_FILE_VALIDATION=1
+TMP=C:\Users\lavan\AppData\Local\Temp
+HOME=C:\Users\lavan
+PROCESSOR_REVISION=1100
+PROCESSOR_ARCHITECTURE=x86
+PATHEXT=.COM;.EXE;.BAT;.CMD;.VBS;.VBE;.JS;.JSE;.WSF;.WSH;.MSC;.CPL
+_OLD_VIRTUAL_PATH=C:\Users\lavan\AppData\Local\Programs\Microsoft VS Code;C:\app\Lavanya\product\21c\dbhomeXE\bin;D:\Laav\dbhomeXE\bin;C:\Program Files\Common Files\Oracle\Java\javapath;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\Java\jdk-23\bin;C:\Program Files\Snowflake SnowSQL\;C:\Users\lavan\Git\cmd;C:\Users\lavan\AppData\Local\Programs\Python\Python310\Scripts\;C:\Users\lavan\AppData\Local\Programs\Python\Python310\;C:\Users\lavan\Scripts\;C:\Users\lavan\;C:\Users\lavan\AppData\Local\Programs\Python\Launcher\;C:\Users\lavan\AppData\Local\Microsoft\WindowsApps;C:\Users\lavan\AppData\Local\Microsoft\WinGet\Packages\Schniz.fnm_Microsoft.Winget.Source_8wekyb3d8bbwe;C:\Users\lavan\AppData\Local\Programs\Microsoft VS Code\bin;;c:\Users\lavan\.vscode\extensions\ms-python.debugpy-2026.7.11211011-win32-x64\bundled\scripts\noConfigScripts
+GIT_ASKPASS=c:\Users\lavan\AppData\Roaming\Code\User\globalStorage\vscode.git\askpass\493597c785d4c5cb\askpass.sh
+GIT_EXEC_PATH=C:/Users/lavan/Git/mingw64/libexec/git-core
+TEMP=C:\Users\lavan\AppData\Local\Temp
+LOCALAPPDATA=C:\Users\lavan\AppData\Local
+MSYSTEM=MINGW64
+TERM=xterm-256color
+VIRTUAL_ENV_PROMPT=nlp_env
+PROCESSOR_IDENTIFIER=AMD64 Family 23 Model 17 Stepping 0, AuthenticAMD
+COLORTERM=truecolor
+JAVA_HOME=C:\Program Files\Java\jdk-23
+USERDOMAIN=Lavanya
+ProgramFiles(x86)=C:\Program Files (x86)
+VSCODE_NONCE=af852bb3-e9d3-4a1a-bd8f-d8f4947d352e
+Path=C:/Users/lavan/Git/mingw64/libexec/git-core;C:\Users\lavan\Git\mingw64\bin;C:\Users\lavan\Git\usr\bin;C:\Users\lavan\bin;C:\Users\lavan\Desktop\nlp projects\nlp_env\Scripts;C:\Users\lavan\AppData\Local\Programs\Microsoft VS Code;C:\app\Lavanya\product\21c\dbhomeXE\bin;D:\Laav\dbhomeXE\bin;C:\Program Files\Common Files\Oracle\Java\javapath;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\Java\jdk-23\bin;C:\Program Files\Snowflake SnowSQL\;C:\Users\lavan\Git\cmd;C:\Users\lavan\AppData\Local\Programs\Python\Python310\Scripts\;C:\Users\lavan\AppData\Local\Programs\Python\Python310\;C:\Users\lavan\Scripts\;C:\Users\lavan\;C:\Users\lavan\AppData\Local\Programs\Python\Launcher\;C:\Users\lavan\AppData\Local\Microsoft\WindowsApps;C:\Users\lavan\AppData\Local\Microsoft\WinGet\Packages\Schniz.fnm_Microsoft.Winget.Source_8wekyb3d8bbwe;C:\Users\lavan\AppData\Local\Programs\Microsoft VS Code\bin;;c:\Users\lavan\.vscode\extensions\ms-python.debugpy-2026.7.11211011-win32-x64\bundled\scripts\noConfigScripts
+TERM_PROGRAM=vscode
+PROCESSOR_LEVEL=23
+NUMBER_OF_PROCESSORS=4
+TMPDIR=C:\Users\lavan\AppData\Local\Temp
+VSCODE_GIT_ASKPASS_EXTRA_ARGS=
+TERM_PROGRAM_VERSION=1.118.1
+VSCODE_GIT_ASKPASS_MAIN=c:\Users\lavan\AppData\Roaming\Code\User\globalStorage\vscode.git\askpass\493597c785d4c5cb\askpass-main.js
+PSModulePath=C:\Users\lavan\OneDrive\Documents\WindowsPowerShell\Modules;C:\Program Files\WindowsPowerShell\Modules;C:\WINDOWS\system32\WindowsPowerShell\v1.0\Modules
+PUBLIC=C:\Users\Public
+VSCODE_GIT_IPC_HANDLE=\\.\pipe\vscode-git-5ab1a6b072-sock
+CommonProgramFiles=C:\Program Files (x86)\Common Files
+VSCODE_INJECTION=1
+VSCODE_DEBUGPY_ADAPTER_ENDPOINTS=c:\Users\lavan\.vscode\extensions\ms-python.debugpy-2026.7.11211011-win32-x64\.noConfigDebugAdapterEndpoints\endpoint-2671c1af103fc37b.txt
+VIRTUAL_ENV=C:\Users\lavan\Desktop\nlp projects\nlp_env
+CHROME_CRASHPAD_PIPE_NAME=\\.\pipe\crashpad_1000_YLXANLEWJWJLTWLH
+PLINK_PROTOCOL=ssh
+ProgramData=C:\ProgramData
+ProgramW6432=C:\Program Files
+ProgramFiles=C:\Program Files (x86)
+EFC_6292=1
+VSCODE_GIT_ASKPASS_NODE=C:\Users\lavan\AppData\Local\Programs\Microsoft VS Code\Code.exe
+SystemRoot=C:\WINDOWS
+PYTHONSTARTUP=c:\Users\lavan\AppData\Roaming\Code\User\workspaceStorage\47eeec122f3648f26eb7667eae50e8ca\ms-python.python\pythonrc.py
+SESSIONNAME=Console
+VSCODE_STABLE=1
+CommonProgramW6432=C:\Program Files\Common Files
+LOGONSERVER=\\LAVANYA
+USERPROFILE=C:\Users\lavan
+USERDOMAIN_ROAMINGPROFILE=Lavanya
+APPDATA=C:\Users\lavan\AppData\Roaming
+HOMEDRIVE=C:
+VSCODE_A11Y_MODE=0
+USERNAME=Lavanya
+PROCESSOR_ARCHITEW6432=AMD64
+PSExecutionPolicyPreference=RemoteSigned
+OS=Windows_NT
+ComSpec=C:\WINDOWS\system32\cmd.exe
+SystemDrive=C:
+windir=C:\WINDOWS
+LANG=en_US.UTF-8
+ALLUSERSPROFILE=C:\ProgramData
+
+
+------------
+Diagnostic: File system
+Skipped: False
+Success: True
+Exception: None
+Log:
+Temporary directory is 'C:\Users\lavan\AppData\Local\Temp\'...
+Checking basic file I/O...
+Writing to temporary file 'C:\Users\lavan\AppData\Local\Temp\8fd14056ba3ae14300f1839d'... OK
+Reading from temporary file 'C:\Users\lavan\AppData\Local\Temp\8fd14056ba3ae14300f1839d'... OK
+Deleting temporary file 'C:\Users\lavan\AppData\Local\Temp\8fd14056ba3ae14300f1839d'... OK
+Testing IFileSystem instance...
+UserHomePath: C:\Users\lavan
+UserDataDirectoryPath: C:\Users\lavan\.gcm
+GetCurrentDirectory(): C:\Users\lavan\Desktop\nlp projects
+
+------------
+Diagnostic: Networking
+Skipped: False
+Success: True
+Exception: None
+Log:
+Checking networking and HTTP stack...
+Creating HTTP client... OK
+IsNetworkAvailable: True
+Sending HEAD request to http://example.com...Sending HEAD request to https://example.com... OK
+ OK
+Acquiring free TCP port... OK
+Testing local HTTP loopback connections...
+Creating new HTTP listener for http://localhost:55107/... OK
+Waiting for loopback connection... OK
+Writing response... OK
+Waiting for response data... OK
+Loopback connection data OK
+
+------------
+Diagnostic: Git
+Skipped: False
+Success: True
+Exception: None
+Log:
+Getting Git version... OK
+Git version is '2.50.1.windows.1'
+Locating current repository...Git repository at 'C:/Users/lavan/Desktop/nlp projects/.git'
+ OK
+Listing all Git configuration... OK
+Git configuration:
+file:C:/Users/lavan/Git/etc/gitconfig	diff.astextplain.textconv=astextplain
+file:C:/Users/lavan/Git/etc/gitconfig	filter.lfs.clean=git-lfs clean -- %f
+file:C:/Users/lavan/Git/etc/gitconfig	filter.lfs.smudge=git-lfs smudge -- %f
+file:C:/Users/lavan/Git/etc/gitconfig	filter.lfs.process=git-lfs filter-process
+file:C:/Users/lavan/Git/etc/gitconfig	filter.lfs.required=true
+file:C:/Users/lavan/Git/etc/gitconfig	http.sslbackend=schannel
+file:C:/Users/lavan/Git/etc/gitconfig	core.autocrlf=true
+file:C:/Users/lavan/Git/etc/gitconfig	core.fscache=true
+file:C:/Users/lavan/Git/etc/gitconfig	core.symlinks=false
+file:C:/Users/lavan/Git/etc/gitconfig	pull.rebase=false
+file:C:/Users/lavan/Git/etc/gitconfig	credential.helper=manager
+file:C:/Users/lavan/Git/etc/gitconfig	credential.https://dev.azure.com.usehttppath=true
+file:C:/Users/lavan/Git/etc/gitconfig	init.defaultbranch=master
+file:C:/Users/lavan/.gitconfig	user.email=lavanyamupparaju16@gmail.com
+file:C:/Users/lavan/.gitconfig	user.name=lavanya-m16
+file:.git/config	core.repositoryformatversion=0
+file:.git/config	core.filemode=false
+file:.git/config	core.bare=false
+file:.git/config	core.logallrefupdates=true
+file:.git/config	core.symlinks=false
+file:.git/config	core.ignorecase=true
+file:.git/config	remote.origin.url=https://github.com/lavanya-m16/resume-analyzer.git
+file:.git/config	remote.origin.fetch=+refs/heads/*:refs/remotes/origin/*
+
+
+------------
+Diagnostic: Credential storage
+Skipped: False
+Success: True
+Exception: None
+Log:
+ICredentialStore instance is of type: CredentialStore
+Writing test credential... OK
+Reading test credential... OK
+Deleting test credential... OK
+
+------------
+Diagnostic: Microsoft authentication (AAD/MSA)
+Skipped: False
+Success: True
+Exception: None
+Log:
+Broker is not enabled.
+Flow type is: Auto
+Gathering MSAL token cache data... OK
+CacheDirectory: C:\Users\lavan\AppData\Local\.IdentityService
+CacheFileName: msal.cache
+CacheFilePath: C:\Users\lavan\AppData\Local\.IdentityService\msal.cache
+Creating cache helper... OK
+Verifying MSAL token cache persistence... OK
+
+------------
+Diagnostic: GitHub API
+Skipped: False
+Success: True
+Exception: None
+Log:
+Using 'https://github.com/' as API target.
+Querying '/meta' endpoint... OK
+

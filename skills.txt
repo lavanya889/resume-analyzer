@@ -1,0 +1,28 @@
+python
+sql
+snowflake
+machine learning
+deep learning
+nlp
+generative ai
+agentic ai
+llm
+large language models
+rag
+langchain
+langgraph
+mcp
+fastapi
+tensorflow
+pytorch
+aws
+azure
+gcp
+docker
+kubernetes
+faiss
+chromadb
+pinecone
+numpy
+pandas
+scikit-learn
